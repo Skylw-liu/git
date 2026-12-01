@@ -5,8 +5,10 @@
 ## 使用
 
 ```bash
-git clone git@github.com:SkyLW/git.git
+git clone https://github.com/Skylw-liu/git.git
 ```
+
+远端：<https://github.com/Skylw-liu/git>
 
 ## 目录结构
 
